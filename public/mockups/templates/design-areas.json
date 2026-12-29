@@ -1,0 +1,195 @@
+{
+  "cups": {
+    "ceramic-mug": {
+      "front": {
+        "x": 150,
+        "y": 120,
+        "width": 200,
+        "height": 180,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "side": {
+        "x": 180,
+        "y": 100,
+        "width": 160,
+        "height": 200,
+        "rotation": -15,
+        "perspective": "curved"
+      },
+      "wrap": {
+        "x": 120,
+        "y": 110,
+        "width": 260,
+        "height": 190,
+        "rotation": 0,
+        "perspective": "cylindrical"
+      }
+    },
+    "travel-mug": {
+      "front": {
+        "x": 140,
+        "y": 80,
+        "width": 180,
+        "height": 220,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "side": {
+        "x": 160,
+        "y": 70,
+        "width": 140,
+        "height": 240,
+        "rotation": -12,
+        "perspective": "curved"
+      }
+    },
+    "magic-mug": {
+      "front": {
+        "x": 145,
+        "y": 125,
+        "width": 190,
+        "height": 170,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "transform-area": {
+        "x": 145,
+        "y": 125,
+        "width": 190,
+        "height": 170,
+        "rotation": 0,
+        "perspective": "flat",
+        "effect": "heat-reveal"
+      }
+    }
+  },
+  "tshirts": {
+    "regular-tshirt": {
+      "front": {
+        "x": 180,
+        "y": 150,
+        "width": 240,
+        "height": 280,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "back": {
+        "x": 180,
+        "y": 150,
+        "width": 240,
+        "height": 280,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "chest-pocket": {
+        "x": 320,
+        "y": 180,
+        "width": 80,
+        "height": 60,
+        "rotation": 0,
+        "perspective": "flat"
+      }
+    },
+    "polo-shirt": {
+      "front": {
+        "x": 185,
+        "y": 160,
+        "width": 230,
+        "height": 260,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "back": {
+        "x": 185,
+        "y": 160,
+        "width": 230,
+        "height": 260,
+        "rotation": 0,
+        "perspective": "flat"
+      }
+    },
+    "hoodie": {
+      "front": {
+        "x": 170,
+        "y": 180,
+        "width": 260,
+        "height": 300,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "back": {
+        "x": 170,
+        "y": 180,
+        "width": 260,
+        "height": 300,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "hood": {
+        "x": 220,
+        "y": 80,
+        "width": 160,
+        "height": 120,
+        "rotation": 0,
+        "perspective": "curved"
+      }
+    }
+  },
+  "mobile-cases": {
+    "iphone-case": {
+      "back": {
+        "x": 50,
+        "y": 80,
+        "width": 200,
+        "height": 360,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "camera-cutout": {
+        "x": 180,
+        "y": 100,
+        "width": 60,
+        "height": 60,
+        "rotation": 0,
+        "type": "exclusion"
+      },
+      "logo-area": {
+        "x": 125,
+        "y": 200,
+        "width": 50,
+        "height": 50,
+        "rotation": 0,
+        "perspective": "flat"
+      }
+    },
+    "samsung-case": {
+      "back": {
+        "x": 45,
+        "y": 75,
+        "width": 210,
+        "height": 380,
+        "rotation": 0,
+        "perspective": "flat"
+      },
+      "camera-cutout": {
+        "x": 170,
+        "y": 95,
+        "width": 80,
+        "height": 80,
+        "rotation": 0,
+        "type": "exclusion"
+      }
+    },
+    "generic-case": {
+      "back": {
+        "x": 48,
+        "y": 78,
+        "width": 204,
+        "height": 370,
+        "rotation": 0,
+        "perspective": "flat"
+      }
+    }
+  }
+}
